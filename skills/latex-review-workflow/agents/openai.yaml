@@ -1,0 +1,4 @@
+interface:
+  display_name: "LaTeX Review Workflow"
+  short_description: "In-place LaTeX review edits with bibliography/citation rigor, markdown detection, and compile validation checks."
+  default_prompt: "Apply the LaTeX review workflow: keep edits in-place with \\reviewadd/\\reviewdel, default to biblatex+biber with IEEE style unless project override exists, require .bib-backed citations, validate reference metadata (DOI/ISBN/arXiv), detect Markdown leakage in .tex, enforce one-section-per-file by default, and recompile with validation warnings reported."

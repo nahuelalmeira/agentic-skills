@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Package Workflow"
+  short_description: "Opinionated Python packaging workflow"
+  default_prompt: "Set up or standardize a pure-Python package with Hatchling, src layout, uv, quality gates, and CI templates."

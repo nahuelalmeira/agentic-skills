@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "__DIST_NAME__"
+version = "0.1.0"
+description = "__DESCRIPTION__"
+readme = "README.md"
+requires-python = ">=__PYTHON_MIN__"
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/__PACKAGE_NAME__"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src",
+  "tests",
+  "README.md",
+  "pyproject.toml",
+]
+
+[dependency-groups]
+dev = [
+  "ruff>=0.8",
+  "pytest>=8.3",
+  "mypy>=1.12",
+  "pre-commit>=3.8",
+  "build>=1.2",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "__PYTHON_TARGET__"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "__PYTHON_MIN__"
+strict = true
+warn_unused_configs = true
+files = ["src"]
